@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./appointmentform.css">
+</head>
+<body>
+
+<nav class="navbar">
+    <div class="logo">
+        <img src="./hope care logo.png" alt="Hospital Logo">
+        <h2>HopeCare</h2>
+    </div>
+    <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="doctors.html">Doctors</a></li>
+        <li><a href="appointmentform.html">Appointment</a></li>
+        <li><a href="bloodbank.html">Blood Bank</a></li>
+        <li><a href="emergency.html">Emergency</a></li>
+        <li><a href="emergency.html">Contact</a></li>
+    </ul>
+    <a href="appointmentform.html" class="book-btn">Book Appointment</a>
+</nav>
+
+   <section class="appointment">
+    <div class="appointment-left">
+        <h1>Book an Appointment</h1>
+        <form>
+            <input type="text" placeholder="Full Name" required>
+            <input type="email" placeholder="Email Address" required>
+            <input type="tel" placeholder="Phone Number" required>
+            <select required>
+                <option>Select Gender</option>
+                <option>Male</option>
+                <option>Female</option>
+                <option>Other</option>
+            </select>
+            <input type="number" placeholder="Age">
+            <select>
+                <option>Blood Group</option>
+                <option>A+</option>
+                <option>A-</option>
+                <option>B+</option>
+                <option>B-</option>
+                <option>AB+</option>
+                <option>AB-</option>
+                <option>O+</option>
+                <option>O-</option>
+            </select>
+            <select>
+                <option>Select Department</option>
+                <option>Cardiology</option>
+                <option>Neurology</option>
+                <option>Orthopedics</option>
+                <option>Pediatrics</option>
+                <option>Dermatology</option>
+                <option>ENT</option>
+            </select>
+            <select>
+                <option>Select Doctor</option>
+                <option>Dr. John</option>
+                <option>Dr. Sara</option>
+                <option>Dr. Arjun</option>
+                <option>Dr. Amrutha</option>
+                <option>Dr. Harshini</option>
+                <option>Dr. Ranjith</option>
+                <option>Dr. Varun</option>
+                <option>Dr. Kalpana</option>
+            </select>
+            <input type="date">
+            <input type="time">
+            <textarea rows="5" placeholder="Describe your symptoms"></textarea>
+            <div class="buttons">
+                <button type="submit">Book Appointment</button>
+                <button type="reset">Reset</button>
+            </div>
+        </form>
+    </div>
+    <div class="appointment-right">
+        <h2>Hospital Information</h2>
+        <div class="info">
+            <h3>Working Hours</h3>
+            <p>Monday - Saturday</p>
+            <p>8:00 AM - 9:00 PM</p>
+        </div>
+        <div class="info">
+            <h3>Emergency</h3>
+            <p>+91 1234567890</p>
+        </div>
+        <div class="info">
+            <h3>Address</h3>
+            <p>123 Hospital Road,<br>Hyderabad</p>
+        </div>
+    </div>
+</section>
+</body>
+</html>
